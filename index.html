@@ -535,6 +535,12 @@ main>section::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0,
    – Leuchtflächen im ersten Bildschirm in eigene Ebene gekapselt */
 .pane{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 .aura-bg{contain:strict}
+
+/* Julia 28.11: Link zu den Preisen unter den Arbeiten */
+.gal-price{text-align:center;margin-top:clamp(14px,2.4svh,26px)}
+.gal-price a{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:15px;color:var(--ink-2);transition:border-color .2s,box-shadow .2s,color .2s}
+.gal-price a b{color:var(--gold);font-weight:600}
+@media (hover:hover){.gal-price a:hover{border-color:var(--gold-2);box-shadow:0 0 0 5px rgba(241,226,191,.55);color:var(--ink)}}
 </style>
 <style id="jr-link-css">[data-jr]{cursor:pointer;pointer-events:auto!important}.jr-link{color:inherit;font:inherit;text-decoration:none;cursor:pointer}.jr-link:hover,.jr-link:focus-visible{text-decoration:underline;text-underline-offset:2px}</style></head>
 <body>
@@ -721,6 +727,7 @@ main>section::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0,
         <button class="car-btn next" aria-label="Weiter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
       </div>
     </div>
+    <p class="gal-price reveal"><a href="#preise" class="openPrices">Was kostet mein Set? <b>Alle Preise ansehen</b> <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 
@@ -774,7 +781,7 @@ main>section::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0,
         <blockquote class="quote"><span class="st">★★★★★</span><p>«Sehr sauberes Studio, angenehme Atmosphäre. Alex hat mir die Shellack-Nägel mit Cateye tiptop gemacht, innerhalb 30Minuten. Plus bekam ich noch einen Neukundenrabatt, sehr lieb und aufmerksam. Terminvereinbarung kurzfristig und einfach online. Kann ich nur weiterempfehlen.»</p><footer>Bri S. · Google</footer></blockquote>
         <blockquote class="quote"><span class="st">★★★★★</span><p>«Ich war im Aura Nails Wil und bin rundum zufrieden. Sehr gute und ehrliche Beratung, super freundlicher Kundenservice und ein gepflegtes, sauberes sowie hygienisches Studio. Man fühlt sich sofort wohl und gut aufgehoben. Ich werde definitiv wieder hingehen. Klare Empfehlung! 💅✨»</p><footer>Ladina W. · Google</footer></blockquote>
         <blockquote class="quote"><span class="st">★★★★★</span><p>«Ich war heute das erste Mal da und bin super zufrieden! 🥰 Ich wurde total freundlich empfangen und habe mich direkt wohlgefühlt. Das Studio ist wunderschön und alles ist extrem sauber und hygienisch. Es wurde sehr sorgfältig gearbeitet und meine Nägel sind richtig schön geworden. Ich komme definitiv wieder!»</p><footer>MB · Google</footer></blockquote>
-        <blockquote class="quote"><span class="st">★★★★★</span><p>«Ich bin jedes Mal sehr zufrieden mit meinen Nägeln. Die Atmosphäre im Studio ist sehr angenehm und man fühlt sich direkt wohl. Ich komme immer wieder gerne und kann das Studio nur weiterempfehlen😚»</p><footer>Valentina · Google</footer></blockquote>
+        <blockquote class="quote"><span class="st">★★★★★</span><p>«Ich bin jedes Mal sehr zufrieden mit meinen Nägeln. Die Atmosphäre im Studio ist sehr angenehm und man fühlt sich direkt wohl. Ich komme immer wieder gerne und kann das Studio nur weiterempfehlen😚»</p><footer>Valentina · Google</footer></blockquote>
         <blockquote class="quote"><span class="st">★★★★★</span><p>«Ich bin absolut begeistert Noch nie hatte ich so schöne Nägel😍 das Ergebnis ist einfach perfekt. Das Studio ist sehr sauber, die Atmosphäre angenehm und die Arbeit wird mit viel Liebe zum Detail gemacht.✨🤍 Ich komme auf jeden Fall wieder und kann es nur weiterempfehlen»</p><footer>Bengü B. · Google</footer></blockquote>
         <blockquote class="quote"><span class="st">★★★★★</span><p>«Ich bin mit dem Service und Ergebnis absolut zufrieden. Ob Maniküre oder Pediküre , Haut und Nägel werden erstklassig behandelt, 10/10!😍✨💅🏼 liebe die Resultate, Vibes und Hygiene vom Salon!»</p><footer>Evelyn A. · Google</footer></blockquote>
         <blockquote class="quote"><span class="st">★★★★★</span><p>«Ich habe eine tolle Beratung und wunderschöne Nägel für meine bevorstehende Hochzeit erhalten. Vielen lieben Dank nochmals für eure tolle Arbeit!!»</p><footer>Valerie K. · Google</footer></blockquote>
