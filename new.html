@@ -589,6 +589,16 @@ main>section::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0,
  .mb-book{background:linear-gradient(135deg,#C99A4B,#B4833A);color:#fff}
  .foot{padding-bottom:96px}
 }
+
+/* Julia 30.11: Scroll-Lag weg, Aussehen gleich
+   – Farbschleier der Blöcke: weiche Verläufe brauchen keine zusätzliche Live-Unschärfe (Pixelunterschied ≤8/255)
+   – Einblenden beim Scrollen nur mit Deckkraft und Bewegung (Endbild identisch)
+   – Foto im Block Besuch vorab weichgezeichnet statt Live-Filter */
+.pearl:before{filter:none!important}
+.reveal{filter:none!important}
+.fenster .bg{filter:none!important;background-image:url(img/front_blur.webp)!important}
+/* weicher Rand der Farbschleier als Farbverlauf statt Live-Maske (Pixelunterschied ≤4/255) */
+.pearl:before{-webkit-mask-image:none!important;mask-image:none!important;background:linear-gradient(180deg,#FAF8F8 0,rgba(250,248,248,0) 170px,rgba(250,248,248,0) calc(100% - 170px),#FAF8F8 100%),radial-gradient(900px 520px at 80% 10%,rgba(190,170,232,.20),transparent 70%),radial-gradient(700px 460px at 10% 90%,rgba(205,190,240,.16),transparent 70%),conic-gradient(from 210deg at 70% 30%,rgba(201,166,232,.10),rgba(241,226,191,.14),rgba(201,166,232,.10))!important}
 </style>
 <style id="jr-link-css">[data-jr]{cursor:pointer;pointer-events:auto!important}.jr-link{color:inherit;font:inherit;text-decoration:none;cursor:pointer}.jr-link:hover,.jr-link:focus-visible{text-decoration:underline;text-underline-offset:2px}</style><style id="on-css">
 .onsw{position:fixed;left:16px;bottom:16px;z-index:95;display:flex;padding:4px;border-radius:999px;background:rgba(43,35,32,.9);box-shadow:0 10px 30px -10px rgba(0,0,0,.45);font:700 13px/1 "Urbanist",sans-serif;letter-spacing:.08em}
